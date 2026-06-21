@@ -1,0 +1,50 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.page {
+    min-height: 100vh;
+    background-color: #f8f6f3;
+    padding: 70px 20px;
+    text-align: center;
+}
+
+.page h1 {
+    font-size: 2.5rem;
+    color: #5c4033;
+    margin-bottom: 15px;
+}
+
+.page p {
+    color: #666;
+    margin-bottom: 40px;
+}
+
+.service-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.service-card {
+    width: 320px;
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #e5e5e5;
+    text-align: left;
+}
+
+.service-card h2 {
+    color: #8b6b4a;
+    margin-bottom: 12px;
+    font-size: 1.3rem;
+}
+
+.service-card p {
+    color: #555;
+    line-height: 1.6;
+}

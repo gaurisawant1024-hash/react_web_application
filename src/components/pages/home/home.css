@@ -1,0 +1,242 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f7f7f7;
+}
+
+/* Hero Banner */
+.hero {
+  height: 350px;
+  background: url("https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=1200")
+    center/cover;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-content {
+  text-align: center;
+  color: white;
+}
+
+.hero-content h1 {
+  font-size: 60px;
+  margin: 0;
+}
+
+.hero-content p {
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+/* About Section */
+.about {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 80px 10%;
+  background-color: white;
+  align-items: center;
+  gap: 50px;
+}
+
+.about-image img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 10px;
+}
+
+.about-content {
+  flex: 1;
+}
+
+.about-content h5 {
+  color: #ff6b57;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.about-content h2 {
+  font-size: 40px;
+  margin: 0 0 20px 0;
+}
+
+.about-content p {
+  color: #555;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.about-content button {
+  margin-top: 20px;
+  background: black;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+/* Why Choose Us Section */
+.choose {
+  display: flex;
+  flex-wrap: wrap;
+  background-color: #fff;
+  padding: 80px 10%;
+  gap: 50px;
+}
+
+.choose-left {
+  flex: 1;
+}
+
+.choose-left h2 {
+  font-size: 36px;
+}
+
+.choose-left p {
+  margin-top: 20px;
+  font-size: 16px;
+  color: #555;
+}
+
+.choose-left button {
+  margin-top: 20px;
+  background: black;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.choose-right {
+  flex: 2;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.box {
+  background: white;
+  padding: 30px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.box h3 {
+  font-size: 20px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.box p {
+  font-size: 14px;
+  color: #777;
+}
+
+/* Interior Section */
+.interior {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  padding: 80px 10%;
+  background-color: #fff;
+  gap: 50px;
+}
+
+.interior-text {
+  flex: 1;
+}
+
+.interior-text h5 {
+  color: #ff6b57;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.interior-text h2 {
+  font-size: 40px;
+  margin: 0 0 20px 0;
+}
+
+.interior-text p {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.6;
+}
+
+.interior-text button {
+  margin-top: 20px;
+  background: black;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.interior-image img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 10px;
+}
+
+/* Call to Action Section */
+.cta {
+  background-color: #111;
+  color: white;
+  padding: 60px 10%;
+  text-align: center;
+}
+
+.cta-content h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.cta-content p {
+  font-size: 16px;
+  margin-bottom: 30px;
+}
+
+.cta-content button {
+  background: transparent;
+  color: white;
+  border: 2px solid white;
+  padding: 12px 30px;
+  cursor: pointer;
+  font-size: 16px;
+  border-radius: 5px;
+}
+
+/* Footer */
+.footer {
+  background-color: #222;
+  color: white;
+  text-align: center;
+  padding: 40px 10%;
+}
+
+.footer p {
+  margin: 5px 0;
+  font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .about,
+  .interior,
+  .choose,
+  .cta {
+    flex-direction: column;
+  }
+
+  .choose-right {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-content h1 {
+    font-size: 40px;
+  }
+}

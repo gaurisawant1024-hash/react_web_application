@@ -1,0 +1,101 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.about-container{
+    width: 100%;
+    min-height: 100vh;
+    background-color: #f8f9fa;
+}
+
+/* Hero Section */
+
+.hero-section{
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.hero-section h1{
+    font-size: 2.5rem;
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+
+.hero-section p{
+    max-width: 700px;
+    margin: auto;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #666;
+}
+
+/* About Cards */
+
+.about-content{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 50px 20px;
+}
+
+.cardA{
+    width: 320px;
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #e5e5e5;
+}
+
+.cardA h2{
+    color: #4a90e2;
+    margin-bottom: 15px;
+}
+
+.cardA p{
+    color: #555;
+    line-height: 1.6;
+}
+
+.cardA ul{
+    list-style: none;
+}
+
+.cardA ul li{
+    padding: 8px 0;
+    color: #555;
+}
+
+/* Statistics Section */
+
+.stats-section{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 20px 20px 60px;
+}
+
+.stat-box{
+    width: 200px;
+    background-color: white;
+    text-align: center;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #e5e5e5;
+}
+
+.stat-box h3{
+    font-size: 2rem;
+    color: #4a90e2;
+    margin-bottom: 10px;
+}
+
+.stat-box p{
+    font-size: 1rem;
+    color: #666;
+}
